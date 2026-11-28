@@ -1,0 +1,1 @@
+# Project 04 — Decision Tree Classifier\nRun: `python train_classifier.py`. Uses the Wisconsin Breast Cancer dataset bundled in scikit-learn; splits train/test data, trains a Decision Tree, reports accuracy and classification metrics, saves confusion matrix, feature importance and a Joblib model. Educational benchmark only; never use for medical decisions.\n
