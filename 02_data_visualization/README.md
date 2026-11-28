@@ -1,0 +1,1 @@
+# Project 02 — Iris Data Visualization\nRun: `python visualize_iris.py`. Generates a bar chart, scatter plot, histograms, box plots and correlation heatmap in outputs/. Uses Iris data bundled with scikit-learn.\n
