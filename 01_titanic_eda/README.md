@@ -1,0 +1,1 @@
+# Project 01 — Titanic EDA\nRun: `python eda_titanic.py`. Fetches the public Titanic CSV, inspects head/info/describe, reports missing values and duplicates, imputes missing values, groups survival by sex/class/port, and saves CSV summaries in outputs/. Dataset: https://raw.githubusercontent.com/mwaskom/seaborn-data/master/titanic.csv\n
