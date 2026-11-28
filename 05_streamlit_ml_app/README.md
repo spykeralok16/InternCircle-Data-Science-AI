@@ -1,0 +1,1 @@
+# Project 05 — Streamlit ML App\nTrain Project 04 first to create artifacts/decision_tree_model.joblib. Install requirements and run `streamlit run app.py`. For Streamlit Community Cloud, deploy this app from the portfolio repository and make the model artifact available at the path used by app.py. Educational demo only, not medical advice.\n
